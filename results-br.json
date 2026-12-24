@@ -22,17 +22,6 @@
     "sectionsRemainingPct": 0.0
   },
   {
-    "code": "AP",
-    "lula": 222968,
-    "flavio": 198674,
-    "updated": "25/10/2026 23:26:56",
-    "source": "TSE — EA20",
-    "sourceUrl": "https://resultados.tse.jus.br/oficial/ele2026/6258/dados/ap/ap-c0001-e006258-u.json",
-    "partial": true,
-    "sectionsCountedPct": 100.0,
-    "sectionsRemainingPct": 0.0
-  },
-  {
     "code": "AM",
     "lula": 1145783,
     "flavio": 975245,
